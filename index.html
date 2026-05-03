@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <!-- All-main.css -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- normalize.css -->
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- style.css -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Results summary component</title>
+
+  </head>
+  <body>
+    <header>
+      <h1>Results summary component</h1>
+    </header>
+
+    <main>
+      <!-- Start card -->
+      <section class="card">
+        <!-- Start Result -->
+        <section class="result">
+          <h2>Your Result</h2>
+
+          <div class="final_result">76 <span>of 100</span></div>
+
+          <div class="result_text">
+            <h3>Great</h3>
+            <p>
+              You scored higher than 65% of the people who have taken these
+              tests.
+            </p>
+          </div>
+        </section>
+        <!-- End Result -->
+        <!-- Start Summary  -->
+        <section class="summary">
+          <h2>Summary</h2>
+
+          <ul class="summary_percent">
+            <li class="precent">
+              <div class="overlay red_lay"></div>
+              <img src="assets/images/icon-reaction.svg" alt="" />
+              <span class="component raction">Reaction</span>
+              <div class="prog">
+                <span
+                  class="reaction_prog"
+                  style="width: 80%"
+                  data-progress="80%"
+                ></span>
+              </div>
+              <strong class="component_result"> 80<span> / 100</span> </strong>
+            </li>
+
+            <li class="precent">
+              <div class="overlay orange_lay"></div>
+              <img src="assets/images/icon-memory.svg" alt="" />
+              <span class="component memory">Memory</span>
+              <div class="prog">
+                <span
+                  class="memory_prog"
+                  style="width: 92%"
+                  data-progress="92%"
+                ></span>
+              </div>
+              <strong class="component_result"> 92<span> / 100</span> </strong>
+            </li>
+
+            <li class="precent">
+              <div class="overlay green_lay"></div>
+              <img src="assets/images/icon-verbal.svg" alt="" />
+              <span class="component verbal">Verbal</span>
+              <div class="prog">
+                <span
+                  class="verbal_prog"
+                  style="width: 61%"
+                  data-progress="61%"
+                ></span>
+              </div>
+              <strong class="component_result"> 61<span> / 100</span> </strong>
+            </li>
+
+            <li class="precent">
+              <div class="overlay blue_lay"></div>
+              <img src="assets/images/icon-visual.svg" alt="" />
+              <span class="component visual">Visual</span>
+              <div class="prog">
+                <span
+                  class="visual_prog"
+                  style="width: 72%"
+                  data-progress="72%"
+                ></span>
+              </div>
+              <strong class="component_result"> 72<span> / 100</span> </strong>
+            </li>
+          </ul>
+
+          <button>Continue</button>
+          <!-- End Summary -->
+        </section>
+      </section>
+      <!-- End card -->
+    </main>
+
+    <footer class="attribution">
+      Challenge by
+      <a target="_blank" href="https://www.frontendmentor.io?ref=challenge"
+        >Frontend Mentor</a
+      >. Coded by
+      <a
+        target="_blank"
+        href="https://www.frontendmentor.io/profile/EngMostafaMansour"
+        >Eng.Mostafa Mansour</a
+      >.
+    </footer>
+  </body>
+</html>
